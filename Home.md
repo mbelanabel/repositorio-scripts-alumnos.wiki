@@ -9,4 +9,4 @@ Pequeña ayuda para los shell script
 - [LÍNEA DE ÓRDENES](https://github.com/mbelanabel/repositorio-scripts-alumnos/wiki/ORDENES)
 - [CONTROL DE SENTENCIAS](https://github.com/mbelanabel/repositorio-scripts-alumnos/wiki/OTROS)
 
-- [EJEMPLOS](https://github.com/jtondadi/repositorio-scripts-alumnos/wiki/)
+- [EJEMPLOS select y case](https://github.com/jtondadi/repositorio-scripts-alumnos/wiki/)
