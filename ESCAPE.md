@@ -1,3 +1,5 @@
+** SECUENCIAS DE ESCAPE **
+
 - \c impide saltar una línea
 - \n retorno de carro
 - \t tabulación; \f salto de página
