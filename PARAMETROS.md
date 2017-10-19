@@ -5,4 +5,7 @@
 - $? valor de ejecución de un comando: 0 - ejecución ok; 1 – error; 2 - error de dispositivo
 - $@ la lista de todos los parametros pasados (for {VAR} in $@)
 
+- $$ - contiene el PID
+- $! - contiente el PPID (??)
+
 **utilización** echo $1 ...
