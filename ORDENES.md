@@ -16,9 +16,9 @@
 Segundo plano en ejecución: utilizar "&"
 
 **CARACTERES ESPECIALES**
-- "\\"  . inhibe la interpretación del siguiente carácter
+- " \\ ".inhibe la interpretación del siguiente carácter
 - " '' ".no se interpreta lo incluido entrecomillado
-- " "" " no se interpretan los caracteres incluidos, salvo $,\\,",' 
-- " `` " ejecuta la órden incluida
+- " "" ".no se interpretan los caracteres incluidos, salvo $,\\,",' 
+- " `` ".ejecuta la órden incluida
 
   
