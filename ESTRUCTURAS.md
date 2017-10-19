@@ -1,5 +1,6 @@
 **Estructuras de control**
-##CONDICIONALES
+
+##CONDICIONALES##
 ```
 - CONDICIÓN "if"
 
