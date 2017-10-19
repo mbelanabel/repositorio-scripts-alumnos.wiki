@@ -1,5 +1,5 @@
 **Estructuras de control**
-
+```
 - CONDICIÓN "if"
 
 if  condición 
@@ -18,3 +18,4 @@ if   condición
  
     ....
  IMPORTANTE !! cerrar cada IF
+``` 
