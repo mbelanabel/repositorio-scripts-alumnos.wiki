@@ -20,3 +20,20 @@ Permite ejecutar operaciones aritméticas en un proceso.
 - false/true
 	Permite realizar bucles infinitos.
 	while true (do while .t.)
+
+ **FUNCIONES**
+```
+- Las funciones serán definidas al inicio del programa.
+	
+ nombre_función()
+  {
+   instrucción
+   }
+
+-> serán llamadas por el nombre_función, dentro del control del programa-script (sin paréntesis)
+
+
+```
+  tput cup (fila) (columna) - situar la visualización 
+ (x=`pwd`  - guarda en la variable x el valor de pwd)
+ (expr=` ... ` - realiza la operación aritmética) 
