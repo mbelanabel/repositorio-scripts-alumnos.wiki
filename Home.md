@@ -4,3 +4,4 @@ Pequeña ayuda para los shell script
 - [TEST](https://github.com/mbelanabel/repositorio-scripts-alumnos/wiki/TEST)
 - [PARAMETROS](https://github.com/mbelanabel/repositorio-scripts-alumnos/wiki/PARAMETROS)
 - [VARIABLES DE ENTORNO](https://github.com/mbelanabel/repositorio-scripts-alumnos/wiki/ENTORNO)
+- [OPERADORES LÓGICOS](https://github.com/mbelanabel/repositorio-scripts-alumnos/wiki/LOGICOS)
