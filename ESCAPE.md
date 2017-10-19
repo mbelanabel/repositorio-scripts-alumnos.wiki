@@ -1,4 +1,4 @@
-** SECUENCIAS DE ESCAPE **
+**SECUENCIAS DE ESCAPE**
 
 - \c impide saltar una línea
 - \n retorno de carro
