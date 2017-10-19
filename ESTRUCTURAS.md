@@ -21,7 +21,7 @@ if   condición
     ....
  IMPORTANTE !! cerrar cada IF
 ``` 
-##SELECCIÓN
+##SELECCIÓN##
 ```
  Selección "CASE"
 
@@ -53,7 +53,7 @@ if   condición
       fi 
      done
 ``` 
-##BUCLES
+##BUCLES##
 ``` 
   FOR, WHILE y UNTIL
 *for**
@@ -61,5 +61,17 @@ for variable [in lista]
 do
  ordenes
 done
+
+**while**
+while condición
+ do
+  órdenes
+ done
+
+**until**
+until condición
+ do
+  órdenes
+ done
 ```
 
