@@ -19,3 +19,19 @@ if   condición
     ....
  IMPORTANTE !! cerrar cada IF
 ``` 
+
+```
+ Selección "CASE"
+
+ case variable in
+    opción1)
+      ....
+      ;;
+    opción2)
+      ....
+      ;;
+    *) // opcional
+      ....
+      ;;
+ esac
+```
