@@ -30,10 +30,11 @@ Permite ejecutar operaciones aritméticas en un proceso.
    instrucción
    }
 
--> serán llamadas por el nombre_función, dentro del control del programa-script (sin paréntesis)
+-> serán llamadas por el nombre_función, 
+   dentro del control del programa-script (sin paréntesis)
 
 
 ```
-  tput cup (fila) (columna) - situar la visualización 
+  tput cup (fila) (columna) - situar la visualización de "echo"
  (x=`pwd`  - guarda en la variable x el valor de pwd)
  (expr=` ... ` - realiza la operación aritmética) 
