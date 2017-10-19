@@ -35,6 +35,9 @@ Permite ejecutar operaciones aritméticas en un proceso.
 
 
 ```
+
+```
   tput cup (fila) (columna) - situar la visualización de "echo"
  (x=`pwd`  - guarda en la variable x el valor de pwd)
  (expr=` ... ` - realiza la operación aritmética) 
+```
