@@ -1,5 +1,6 @@
 Pequeña ayuda para los shell script
 
+- [GIT (forma local)[https://github.com/mbelanabel/repositorio-scripts-alumnos/wiki/GIT]
 - [SECUENCIAS DE ESCAPE](https://github.com/mbelanabel/repositorio-scripts-alumnos/wiki/ESCAPE)
 - [TEST](https://github.com/mbelanabel/repositorio-scripts-alumnos/wiki/TEST)
 - [PARAMETROS](https://github.com/mbelanabel/repositorio-scripts-alumnos/wiki/PARAMETROS)
