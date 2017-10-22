@@ -1,7 +1,7 @@
 **GIT, DE FORMA LOCAL**
--[guia para github ,escritorio](https://blog.desdelinux.net/guia-rapida-para-utilizar-github/)
--[Fundamentos Git](https://git-scm.com/book/es/v1/Empezando-Fundamentos-de-Git)
--[Tutorial Git](https://fortinux.gitbooks.io/humble_tips/capitulo_1_usando_aplicaciones_en_linux/tutorial_instalar_y_configurar_git_en_gnulinux.html)
+- [guia para github ,escritorio](https://blog.desdelinux.net/guia-rapida-para-utilizar-github/)
+- [Fundamentos Git](https://git-scm.com/book/es/v1/Empezando-Fundamentos-de-Git)
+- [Tutorial Git](https://fortinux.gitbooks.io/humble_tips/capitulo_1_usando_aplicaciones_en_linux/tutorial_instalar_y_configurar_git_en_gnulinux.html)
 
 ```
 
@@ -15,7 +15,8 @@ git config --global user.email "email_id"
 ** CONEXIÓN ssh segura (crear clave)
 ssh-keygen -t rsa -C "usuario@email.com"
 cat ~/.ssh/id_rsa.pub
-!! una vez creada la clave pública-- copiar en cuenta de Git /(la clave SSH) : https://github.com/settings/ssh
+!! una vez creada la clave pública 
+   -- copiar en cuenta de Git /(la clave SSH) : https://github.com/settings/ssh
 
 ** VERIFICAR
 https://github.com/settings/ssh
