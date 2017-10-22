@@ -1,8 +1,9 @@
-## USO DE GIT, DE FORMA LOCAL ## 
-[guia para github (escritorio)](https://blog.desdelinux.net/guia-rapida-para-utilizar-github/)
+**GIT, DE FORMA LOCAL**
+[guia para github ,escritorio](https://blog.desdelinux.net/guia-rapida-para-utilizar-github/)
 [Fundamentos Git](https://git-scm.com/book/es/v1/Empezando-Fundamentos-de-Git)
 [Tutorial Git](https://fortinux.gitbooks.io/humble_tips/capitulo_1_usando_aplicaciones_en_linux/tutorial_instalar_y_configurar_git_en_gnulinux.html)
 
+```
 ** instalación en Linux (para Windows consultar tutoriales arriba) - cómodo, por la línea de comandos y rápido -
 sudo apt-get install git
 ** configuración incial
@@ -27,3 +28,4 @@ git clone git@github.com:mbelanabel/repositorio-scripts-alumnos.git
 ** disponer de otra copia.
 **
 **
+```
