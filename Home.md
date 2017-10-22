@@ -15,7 +15,10 @@
 #NOTAS#
 **AYUDA FIND**
 para buscar texto 'keyword' sobre los scripts 
-ls | find -print -exec grep "case" {} \; // encuentra en el listado actual los archivos que contenga keyword "case",
+
+- ls | find -print -exec grep "case" {} \; 
+
+// encuentra en el listado actual los archivos que contenga keyword "case",
 teniendo en cuenta que salen todos, y con la opción print del find nos pondrá delante del texto donde encuentre la palabra en grep ("case") en este caso. La mejor manera de comprobarlo es probarlo por vosotros mismos. Incluso se puede redireccionar a un archivo. Según las necesidades de cada uno.
 
 
