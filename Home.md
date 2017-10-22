@@ -1,7 +1,7 @@
-##GIT HUB
+**GIT HUB**
 - [GIT (forma local)](https://github.com/mbelanabel/repositorio-scripts-alumnos/wiki/GIT)
 
-##SHELL SCRIPT
+**SHELL SCRIPT**
 - [SECUENCIAS DE ESCAPE](https://github.com/mbelanabel/repositorio-scripts-alumnos/wiki/ESCAPE)
 - [TEST](https://github.com/mbelanabel/repositorio-scripts-alumnos/wiki/TEST)
 - [PARAMETROS](https://github.com/mbelanabel/repositorio-scripts-alumnos/wiki/PARAMETROS)
