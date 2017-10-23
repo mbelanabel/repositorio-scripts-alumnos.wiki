@@ -12,7 +12,7 @@
 - [CONTROL DE SENTENCIAS](https://github.com/mbelanabel/repositorio-scripts-alumnos/wiki/OTROS)
 - [EJEMPLOS select y case](https://github.com/jtondadi/repositorio-scripts-alumnos/wiki/)
 
-#NOTAS#
+# NOTAS
 **AYUDA FIND**
 para buscar texto 'keyword' sobre los scripts 
 
@@ -20,5 +20,14 @@ para buscar texto 'keyword' sobre los scripts
 
 // encuentra en el listado actual los archivos que contenga keyword "case",
 teniendo en cuenta que salen todos, y con la opción print del find nos pondrá delante del texto donde encuentre la palabra en grep ("case") en este caso. La mejor manera de comprobarlo es probarlo por vosotros mismos. Incluso se puede redireccionar a un archivo. Según las necesidades de cada uno.
+
+**AYUDA DEPURACIÓN**
+- [referencia](http://librosweb.es/foro/pregunta/302/como-se-puede-depurar-un-script-de-bash/)
+- set -x (activar)
+- set +x (desactivar)
+- set -e (detener tan pronto falle (es decir, devuelva un código de salida diferente a 0).
+- set -n, comprueba si tu script contiene algún error de sintaxis.
+- set -v, activa el modo verbose, que hace que se muestre mucha más información sobre la ejecución.
+
 
 
