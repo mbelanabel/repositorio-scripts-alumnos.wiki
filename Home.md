@@ -11,6 +11,7 @@
 - [LÍNEA DE ÓRDENES](https://github.com/mbelanabel/repositorio-scripts-alumnos/wiki/ORDENES)
 - [CONTROL DE SENTENCIAS](https://github.com/mbelanabel/repositorio-scripts-alumnos/wiki/OTROS)
 - [EJEMPLOS select y case](https://github.com/jtondadi/repositorio-scripts-alumnos/wiki/)
+- [PERMISOS](https://github.com/mbelanabel/repositorio-scripts-alumnos/wiki/Permisos)
 
 # NOTAS
 **AYUDA FIND**
