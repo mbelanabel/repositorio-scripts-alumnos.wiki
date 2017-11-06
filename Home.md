@@ -13,6 +13,9 @@
 - [EJEMPLOS select y case](https://github.com/jtondadi/repositorio-scripts-alumnos/wiki/)
 - [PERMISOS](https://github.com/mbelanabel/repositorio-scripts-alumnos/wiki/Permisos)
 
+** REFERENCIAS EN INTERNET (comandos interesantes y otras opciones)
+- [castillo](http://castilloinformatica.com/wiki/index.php?title=P%C3%A1gina_principal)
+
 # NOTAS
 **AYUDA FIND**
 para buscar texto 'keyword' sobre los scripts 
