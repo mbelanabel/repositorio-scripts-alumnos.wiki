@@ -15,10 +15,9 @@
 
 ** REFERENCIAS EN INTERNET (comandos interesantes y otras opciones)
 - [castillo](http://castilloinformatica.com/wiki/index.php?title=P%C3%A1gina_principal)
+- [el shell de linux](https://enavas.blogspot.com.es/2008/04/el-shell-de-linux-comando-grep.html)
 
 # NOTAS
-**AYUDA GREP** (varios ejemplos)
-- [el shell de linux](https://enavas.blogspot.com.es/2008/04/el-shell-de-linux-comando-grep.html)
 **AYUDA FIND**
 para buscar texto 'keyword' sobre los scripts 
 
