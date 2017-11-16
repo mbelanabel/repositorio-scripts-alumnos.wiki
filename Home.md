@@ -18,7 +18,7 @@
 - [el shell de linux](https://enavas.blogspot.com.es/2008/04/el-shell-de-linux-comando-grep.html)
 
 # NOTAS
-**AYUDA FIND**
+**COMANDOS INTERESANTES**
 para buscar texto 'keyword' sobre los scripts 
 - ls | find -print -exec grep "case" {} \\; 
 // encuentra en el listado actual los archivos que contenga keyword "case"
