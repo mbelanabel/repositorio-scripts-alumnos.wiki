@@ -20,11 +20,12 @@
 # NOTAS
 **AYUDA FIND**
 para buscar texto 'keyword' sobre los scripts 
-
 - ls | find -print -exec grep "case" {} \\; 
-
-// encuentra en el listado actual los archivos que contenga keyword "case",
+// encuentra en el listado actual los archivos que contenga keyword "case"
 teniendo en cuenta que salen todos, y con la opción print del find nos pondrá delante del texto donde encuentre la palabra en grep ("case") en este caso. La mejor manera de comprobarlo es probarlo por vosotros mismos. Incluso se puede redireccionar a un archivo. Según las necesidades de cada uno.
+
+- df | cut -c34-45,1-10 | sort -k2 -n | grep -v "none" 
+ (extraemos del comando "df" (información del sistema) columna 1-s.ficheros; columna2-disponibles), además eliminando los que contienen la palabra "none"; se puede combinar según deseemos extraer una información u otra
 
 **AYUDA DEPURACIÓN**
 - [referencia](http://librosweb.es/foro/pregunta/302/como-se-puede-depurar-un-script-de-bash/)
@@ -33,6 +34,3 @@ teniendo en cuenta que salen todos, y con la opción print del find nos pondrá 
 - set -e (detener tan pronto falle (es decir, devuelva un código de salida diferente a 0).
 - set -n, comprueba si tu script contiene algún error de sintaxis.
 - set -v, activa el modo verbose, que hace que se muestre mucha más información sobre la ejecución.
-
-
-
