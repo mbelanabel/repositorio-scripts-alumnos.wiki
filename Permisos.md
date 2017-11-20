@@ -11,3 +11,12 @@ Octal = (Binario) permisos (r "lectura"; w "escritura"; x "ejecución")
 
 → 3 partes para los permisos de archivos y directorios en Linux (USUARIO-GRUPO-OTROS) [ls -l]
 **-rwx.rwx.r-x**
+** U  .G  .O
+
+
+[CHATTR](https://www.solvetic.com/tutoriales/article/1458-entender-los-permisos-linux-chmod/)
+chattr
+
+http://rm-rf.es/permisos-especiales-setuid-setgid-sticky-bit/
+setuid, setgid, sticky bit
+
