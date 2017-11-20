@@ -14,9 +14,7 @@ Octal = (Binario) permisos (r "lectura"; w "escritura"; x "ejecución")
 ** U  .G  .O
 
 
-[CHATTR](https://www.solvetic.com/tutoriales/article/1458-entender-los-permisos-linux-chmod/)
-chattr
+-[CHATTR](https://www.solvetic.com/tutoriales/article/1458-entender-los-permisos-linux-chmod/)
+-[setuid, setgid, sticky bit](http://rm-rf.es/permisos-especiales-setuid-setgid-sticky-bit/)
 
-http://rm-rf.es/permisos-especiales-setuid-setgid-sticky-bit/
-setuid, setgid, sticky bit
 
