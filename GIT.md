@@ -27,9 +27,9 @@ git clone git@github.com:mbelanabel/repositorio-scripts-alumnos.git
 ** con los pasos no debería dar problema alguna;
 ** no obstante arriba están los enlaces a tutoriales y documentación
 ** para posterior configuración y manejo de git en local
-** y descargar con mayor comodidad los scripts 
-** importante: disponer una copia en otro lugar del disco, siempre "es bueno"
-** disponer de otra copia.
+** y descargar con mayor comodidad los scripts. 
+** importante: siempre "es bueno" disponer de otra copia, nunca se sabe cuando la vas a necesitar,
+** y no está de mal tener alguna más, a gusto de cada uno.  
 **
 **
 ```
