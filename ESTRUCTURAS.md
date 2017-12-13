@@ -62,6 +62,12 @@ do
  ordenes
 done
 
+// exp1; exp2; exp3 (ini=0; ini<=10; ini++)
+for (( EXP1; EXP2; EXP3 ))
+do
+	ordenes
+done
+
 **while**
 while condición
  do
