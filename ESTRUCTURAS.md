@@ -56,16 +56,16 @@ if   condición
 ##BUCLES##
 ``` 
   FOR, WHILE y UNTIL
-*for**
+*for** --- recoger valores de una lista ----
 for variable [in lista]
 do
- ordenes
+ órdenes
 done
 
-// exp1; exp2; exp3 (ini=0; ini<=10; ini++)
+// exp1; exp2; exp3 (ini=0; ini<=10; ini++) --- contador --
 for (( EXP1; EXP2; EXP3 ))
 do
-	ordenes
+  órdenes
 done
 
 **while**
