@@ -12,6 +12,7 @@
 - [CONTROL DE SENTENCIAS](https://github.com/mbelanabel/repositorio-scripts-alumnos/wiki/OTROS)
 - [EJEMPLOS select y case](https://github.com/jtondadi/repositorio-scripts-alumnos/wiki/)
 - [PERMISOS](https://github.com/mbelanabel/repositorio-scripts-alumnos/wiki/Permisos)
+- [OPERACIONES MATEMÁTICAS](https://github.com/mbelanabel/repositorio-scripts-alumnos/wiki/OPERACIONES)
 
 ** REFERENCIAS EN INTERNET (comandos interesantes y otras opciones)
 - [castillo](http://castilloinformatica.com/wiki/index.php?title=P%C3%A1gina_principal)
