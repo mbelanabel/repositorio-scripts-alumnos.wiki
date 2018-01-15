@@ -31,10 +31,10 @@ teniendo en cuenta que salen todos, y con la opción print del find nos pondrá 
 filtro para sustitución de carácteres
 sustitutición de ^M (RETORNO DE CARRO CLRF); en ficheros que llegan de Windows, en Linux
 - tr (referencias)
- [comando TR-1, shell tr](https://enavas.blogspot.com.es/2008/03/el-shell-de-linux-comando-tr.html)
- [comando TR-2, sed](https://stackoverflow.com/questions/16826942/replacing-varying-delimiters-using-sed-or-tr)
- [comando TR-3 remover ^M](https://its.ucsc.edu/unix-timeshare/tutorials/clean-ctrl-m.html)
- [comando TR-4 remover ^M](https://www.lawebdelprogramador.com/foros/Unix/746701-Eliminar-caracter-control-M-en-archivos.html)
+- [comando TR-1, shell tr](https://enavas.blogspot.com.es/2008/03/el-shell-de-linux-comando-tr.html)
+- [comando TR-2, sed](https://stackoverflow.com/questions/16826942/replacing-varying-delimiters-using-sed-or-tr)
+- [comando TR-3 remover ^M](https://its.ucsc.edu/unix-timeshare/tutorials/clean-ctrl-m.html)
+- [comando TR-4 remover ^M](https://www.lawebdelprogramador.com/foros/Unix/746701-Eliminar-caracter-control-M-en-archivos.html)
 
 ```
 ls > archivo.txt
