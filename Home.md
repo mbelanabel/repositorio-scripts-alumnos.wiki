@@ -1,3 +1,6 @@
+**REFERENCIA SHELL SCRIPT **
+[https://www.infor.uva.es/~jjalvarez/asignaturas/fundamentos/practicas_linux/SH.pdf](https://www.infor.uva.es/~jjalvarez/asignaturas/fundamentos/practicas_linux/SH.pdf)
+
 **GIT HUB**
 - [GIT (forma local)](https://github.com/mbelanabel/repositorio-scripts-alumnos/wiki/GIT)
 
@@ -61,3 +64,4 @@ for $archivo in $lista
 - set -e (detener tan pronto falle (es decir, devuelva un código de salida diferente a 0).
 - set -n, comprueba si tu script contiene algún error de sintaxis.
 - set -v, activa el modo verbose, que hace que se muestre mucha más información sobre la ejecución.
+
