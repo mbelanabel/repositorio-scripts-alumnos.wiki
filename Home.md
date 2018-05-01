@@ -65,7 +65,7 @@ for $archivo in $lista
 - set -n, comprueba si tu script contiene algún error de sintaxis.
 - set -v, activa el modo verbose, que hace que se muestre mucha más información sobre la ejecución.
 
-**** COMANDO FIND (combinado con script)**
+** COMANDO FIND (combinado con script)**
 find /  -name "*.jpg" -exec sh p.sh "{}" du ";"
 - Localiza todos los archivos "jpg" desde el directorio "/", y realiza la ejecución del script "p.sh", mediante "sh". Se pasan los parametros de archivo ( {} ), y otro segundo que se corresponde con el comando "du -número de bloques", el cual se puede sustituir por otro (wc, wc, file, ...), según las necesidades.
 **contenido: p.sh**
