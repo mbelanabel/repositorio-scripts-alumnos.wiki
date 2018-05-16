@@ -1,6 +1,8 @@
 **REFERENCIA SHELL SCRIPT **
 [https://www.infor.uva.es/~jjalvarez/asignaturas/fundamentos/practicas_linux/SH.pdf](https://www.infor.uva.es/~jjalvarez/asignaturas/fundamentos/practicas_linux/SH.pdf)
 
+[Crear directorio en GIT-HUB](https://github.com/mbelanabel/repositorio-scripts-alumnos/blob/master/crear_directorio.pdf)
+
 **GIT HUB**
 - [GIT (forma local)](https://github.com/mbelanabel/repositorio-scripts-alumnos/wiki/GIT)
 
