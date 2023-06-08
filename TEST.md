@@ -6,7 +6,7 @@
 |                           | test (comparar existencia de archivos)                          | test <operador2> cad1                                    |
 |                           | 0 - cierto, 1 - falso                                           | cadena -> para cadenas nula " $cadena "                  |
 |-------------------------- | --------------------------------------------------------------- | ---------------------------------------------------------|
-|-eq (igual que)            |-a fichero existente                                             | Igual ............................... cadena1  = cadena2 |
+|-eq (igual que)            |                                                                 | Igual ............................... cadena1  = cadena2 |
 |-ne (distinto)             |-b fichero bloque                                                | Distinto ............................ cadena1 != cadena2 |
 |-gt (mayor que)            |-c fichero caracteres                                            | Cadena con datos o longitud > 0  .... -n cadena1         |
 |-lt (menor que)            |-d fichero directorio                                            | Cadena no nula ...................... str cadena1        |
